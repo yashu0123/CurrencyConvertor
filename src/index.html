@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <div class="currency-container">
+            
+            <select name="" id="currency_first">
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+                <option value="JPY">JPY</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+            </select>
+            <input type="number" value="1" id="amount_first" placeholder="Amount">
+        </div>
+            <div class="currency-container">
+            <select name="" id="currency_second">
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+                <option value="JPY">JPY</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+            </select>
+            <input type="number" value="1" id="amount_second" placeholder="Amount" disabled>
+            
+        </div>
+        <p id="exchange-rate">1 USD = 138.5802 JPY  </p>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>
